@@ -1,0 +1,223 @@
+/* =====================================
+   SARAWAK LOKAL - SHOPPING CART
+   ===================================== */
+
+.cart-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.cart-container h1 {
+    color: #244b39;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.cart-products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.cart-image {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background: #f8f5ef;
+    border-radius: 8px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h3 {
+    color: #244b39;
+    margin-bottom: 10px;
+}
+
+.cart-item-info p {
+    margin: 5px 0;
+}
+
+.cart-subtotal {
+    color: #b76b46;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.cart-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.cart-summary h2 {
+    color: #244b39;
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.grand-total {
+    font-size: 20px;
+    color: #244b39;
+}
+
+.cart-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background: #244b39;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 20px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.cart-button:hover {
+    background: #35654e;
+}
+
+.cart-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.cart-continue {
+    display: block;
+    text-align: center;
+    color: #244b39;
+    margin-top: 15px;
+}
+
+.cart-empty {
+    background: white;
+    border-radius: 12px;
+    padding: 50px 25px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.cart-empty .cart-button {
+    max-width: 250px;
+    margin: 20px auto 0;
+}
+
+.cart-warning {
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .cart-image {
+        width: 90px;
+        height: 90px;
+    }
+
+    .cart-container h1 {
+        font-size: 28px;
+    }
+
+}
+
+/* Cart Update and Remove Controls */
+
+.cart-update-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.cart-quantity {
+    width: 65px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.cart-update-btn {
+    background: #244b39;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-update-btn:hover {
+    background: #35654e;
+}
+
+.cart-remove-btn {
+    background: #fff0f0;
+    color: #b91c1c;
+    border: 1px solid #e5b4b4;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+.cart-remove-btn:hover {
+    background: #fbdada;
+}
+
+.cart-alert-success {
+    background: #e7f1ea;
+    color: #166534;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.cart-alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+}

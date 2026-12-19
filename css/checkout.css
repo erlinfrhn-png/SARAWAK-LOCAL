@@ -1,0 +1,571 @@
+
+body {
+    margin: 0;
+    background: #f6f3e9;
+    color: #243c32;
+}
+
+.checkout-header {
+    background: #234a39;
+    padding: 24px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.checkout-logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.checkout-logo span {
+    color: #e5aa70;
+}
+
+.checkout-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.checkout-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.checkout-container {
+    width: 85%;
+    max-width: 1250px;
+    margin: 65px auto;
+}
+
+.checkout-container h1 {
+    color: #234a39;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.checkout-description {
+    margin-bottom: 35px;
+    color: #555555;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.checkout-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    min-width: 0;
+}
+
+.checkout-card h2 {
+    color: #234a39;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.checkout-field {
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+    overflow-wrap: anywhere;
+}
+
+.checkout-field label {
+    color: #777777;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.checkout-field p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.checkout-edit-link {
+    display: inline-block;
+    color: #234a39;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.checkout-product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.checkout-product h3 {
+    font-size: 16px;
+    color: #234a39;
+    margin: 0 0 8px;
+}
+
+.checkout-product p {
+    color: #777777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.checkout-product strong {
+    color: #b66b46;
+    white-space: nowrap;
+}
+
+.checkout-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.checkout-grand-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+    color: #234a39;
+    margin: 25px 0;
+    gap: 10px;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 16px;
+    background: #234a39;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.checkout-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.checkout-back-link {
+    display: block;
+    text-align: center;
+    color: #234a39;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.checkout-payment-note {
+    background: #f6f3e9;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.checkout-error {
+    background: #fde8e8;
+    border: 1px solid #f5b5b5;
+    color: #a51d1d;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-container {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .checkout-container h1 {
+        font-size: 28px;
+    }
+
+    .checkout-card {
+        padding: 20px;
+    }
+
+    .checkout-header {
+        padding: 20px 4%;
+    }
+
+    .checkout-nav {
+        gap: 15px;
+    }
+}
+
+
+/* =================================
+   DUMMY PAYMENT SYSTEM
+================================= */
+
+.payment-form {
+    margin-top: 20px;
+}
+
+.payment-field {
+    margin-bottom: 20px;
+}
+
+.payment-field label {
+    display: block;
+    font-weight: 600;
+    color: #234a39;
+    margin-bottom: 8px;
+}
+
+.payment-field select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5d5d5;
+    border-radius: 7px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.payment-field select:focus {
+    outline: 2px solid #234a39;
+    outline-offset: 2px;
+}
+
+.payment-error {
+    padding: 16px 20px;
+    background: #fce8e8;
+    color: #a52222;
+    border: 1px solid #efb1b1;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.payment-result-card {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.payment-result-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.result-success {
+    color: #218653;
+    background: #e5f3e9;
+}
+
+.result-failed {
+    color: #b42318;
+    background: #fce8e8;
+}
+
+.payment-result-card h1 {
+    color: #234a39;
+    margin-bottom: 12px;
+}
+
+.payment-result-details {
+    text-align: left;
+    margin: 30px 0;
+    overflow-wrap: anywhere;
+}
+
+.payment-result-card .checkout-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+}
+
+.payment-result-card .checkout-back-link {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+
+    .payment-result-card {
+        padding: 22px;
+        margin: 15px auto;
+    }
+
+    .payment-result-card h1 {
+        font-size: 25px;
+    }
+}
+
+
+/* =================================
+   PAYMENT RECEIPT
+================================= */
+
+.receipt-items {
+    margin: 30px 0;
+    text-align: left;
+}
+
+.receipt-items h2 {
+    color: #234a39;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.receipt-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.receipt-table th {
+    background: #234a39;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.receipt-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #eeeeee;
+    vertical-align: top;
+}
+
+.receipt-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.receipt-table tbody tr:nth-child(even) {
+    background: #f6f3e9;
+}
+
+.receipt-table th:nth-child(2),
+.receipt-table td:nth-child(2) {
+    text-align: center;
+}
+
+.receipt-table th:nth-child(3),
+.receipt-table th:nth-child(4),
+.receipt-table td:nth-child(3),
+.receipt-table td:nth-child(4) {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.receipt-table td:last-child {
+    color: #234a39;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+
+    .receipt-table {
+        font-size: 12px;
+    }
+
+    .receipt-table th,
+    .receipt-table td {
+        padding: 10px 8px;
+    }
+
+    .receipt-items h2 {
+        font-size: 18px;
+    }
+}
+
+
+/* =================================
+   PRINT RECEIPT BUTTON
+================================= */
+
+.receipt-print-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 0 0 15px;
+    background: #ffffff;
+    color: #234a39;
+    border: 2px solid #234a39;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.2s, color 0.2s;
+}
+
+.receipt-print-button:hover {
+    background: #234a39;
+    color: #ffffff;
+}
+
+.receipt-print-button:focus-visible {
+    outline: 2px solid #234a39;
+    outline-offset: 3px;
+}
+
+
+/* =================================
+   PRINT-FRIENDLY PAYMENT RECEIPT
+================================= */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        margin: 0;
+    }
+
+    .checkout-header,
+    .receipt-print-button,
+    .checkout-button,
+    .checkout-back-link {
+        display: none !important;
+    }
+
+    .checkout-container {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .payment-result-card {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        background: #ffffff;
+    }
+
+    .payment-result-card::before {
+        content: "SARAWAK LOKAL - PAYMENT RECEIPT";
+        display: block;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #234a39;
+    }
+
+.payment-result-card.receipt-failed::before {
+    content: "SARAWAK LOKAL - FAILED PAYMENT RECORD";
+}
+
+    .payment-result-icon {
+        display: none;
+    }
+
+    .payment-result-card h1 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .payment-result-details {
+        margin: 15px 0;
+    }
+
+    .checkout-field {
+        padding: 6px 0;
+        break-inside: avoid;
+    }
+
+    .checkout-field p {
+        margin: 4px 0;
+        font-size: 12px;
+    }
+
+    .receipt-items {
+        margin: 15px 0;
+    }
+
+    .receipt-table-wrapper {
+        overflow: visible;
+        border-radius: 0;
+    }
+
+    .receipt-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .receipt-table th,
+    .receipt-table td {
+        padding: 8px;
+        border: 1px solid #cccccc;
+        color: #000000;
+        background: #ffffff;
+    }
+
+    .receipt-table thead {
+        display: table-header-group;
+    }
+
+    .receipt-table tr {
+        break-inside: avoid;
+    }
+
+    .checkout-grand-total {
+        font-size: 18px;
+        margin: 15px 0;
+        break-inside: avoid;
+    }
+
+    .checkout-payment-note {
+        background: #ffffff;
+        border: 1px solid #cccccc;
+        font-size: 11px;
+        break-inside: avoid;
+    }
+}
+
